@@ -6,7 +6,7 @@
 <p align="center"><strong>Data Science &amp; AI Automation Learner</strong><br/><sub>Python in the notebook. Intention in every frame.</sub></p>
 
 <p align="center">
-  <a href="https://zeeka-portfolio.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://ameen-nizar.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/ameen-nizar/">LinkedIn</a> &nbsp; / &nbsp;
   <a href="https://github.com/NxAmeen?tab=repositories">Projects</a>
 </p>
@@ -63,8 +63,8 @@ I'm **Ameen Nizar**, exploring the intersection of data, intelligent systems and
 | :--- | :--- | :--- |
 | [NightStay](https://github.com/NxAmeen/Night-Stay---Room-Type-Intelligence) | NYC Airbnb room-type classification with class probabilities and input validation. | Python · scikit-learn · FastAPI |
 | [Olist intelligence](https://github.com/NxAmeen/PostgreSql-x-PowerBi) | A nine-page analytics report connecting sales, delivery and customer reviews. | PostgreSQL · Power BI · DAX |
-| [Ask your PDF](https://zeeka-portfolio.vercel.app/#projects) | A RAG chatbot with source-cited answers and a fallback when the document has no answer. | MiniLM · pgvector · FastAPI |
-| [Breast ultrasound classifier](https://zeeka-portfolio.vercel.app/#projects) | Image classification with augmentation, weighted loss and experiment tracking. Research project; not a clinical tool. | ResNet50 · BUSI · MLflow |
+| [Ask your PDF](https://ameen-nizar.vercel.app/work/ask-your-pdf) | A RAG chatbot with source-cited answers and a fallback when the document has no answer. | MiniLM · pgvector · FastAPI |
+| [Breast ultrasound classifier](https://ameen-nizar.vercel.app/#also) | Image classification with augmentation, weighted loss and experiment tracking. Research project; not a clinical tool. | ResNet50 · BUSI · MLflow |
 
 <p align="center"><sub>More context and creative work on <a href="https://zeeka-portfolio.vercel.app/">my portfolio</a>.</sub></p>
 
@@ -94,6 +94,6 @@ I'm **Ameen Nizar**, exploring the intersection of data, intelligent systems and
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ameen-nizar/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://zeeka-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ameen-nizar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 <p align="center"><sub>Build something useful. Make something meaningful.</sub></p>
