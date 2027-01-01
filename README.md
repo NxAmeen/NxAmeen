@@ -17,9 +17,9 @@
 
 I'm **Ameen Nizar**, exploring the intersection of data, intelligent systems and useful automation. I learn by building: from machine-learning classifiers and document chatbots to analytics dashboards and connected workflows.
 
-- **My foundation:** Python, SQL, data analysis, machine learning, NLP and n8n.
+- **My foundation:** Python, SQL, data analysis, machine learning, deep learning, neural networks (ANN, CNN, RNN, LSTM), NLP and n8n.
 - **Currently exploring:** AI agents, Claude skills, Higgsfield and more capable automations.
-- **Going deeper next:** neural networks, deep learning, LLMs and RAG, building on completed project experience.
+- **Going deeper next:** LLMs and RAG, building on completed project experience.
 - **My creative side:** professional videography and video editing as **Zeekaedits**.
 
 <p align="center"><em>Curiosity in the code. Intention in every frame.</em></p>
